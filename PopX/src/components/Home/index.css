@@ -1,0 +1,45 @@
+@media screen and (max-width: 768px) {
+  .homePageContainer {
+    min-height: 100vh;
+    background-color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    text-align: left;
+  }
+  .homePageContent {
+    padding: 20px;
+  }
+  .homePageHeading {
+    color: black;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .homePageDescription {
+    color: grey;
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  .homePageButton {
+    width: 100%;
+    height: 50px;
+    margin: 5px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+  }
+  .registerButton {
+    background-color: rgb(80, 80, 220);
+    font-size: 17px;
+    font-weight: 550;
+    color: white;
+  }
+  .loginButton {
+    background-color: rgb(176, 176, 215);
+    font-size: 17px;
+    font-weight: 550;
+    color: black;
+  }
+}
