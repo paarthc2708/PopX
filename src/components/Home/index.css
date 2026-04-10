@@ -14,13 +14,14 @@
   .homePageHeading {
     color: black;
     font-size: 25px;
-    font-weight: 600;
+    font-weight: 700;
     margin-bottom: 10px;
   }
   .homePageDescription {
     color: grey;
     font-size: 18px;
     margin-bottom: 15px;
+    padding-right: 40px;
   }
   .homePageButton {
     width: 100%;
