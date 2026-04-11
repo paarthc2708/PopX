@@ -29,7 +29,7 @@
   }
   .loginFormLabel {
     font-size: 14px;
-    color: #6b7280;
+    color: rgb(20, 20, 206);
     margin-bottom: 5px;
   }
   .loginFormInput {
@@ -42,7 +42,7 @@
     margin-bottom: 15px;
   }
   .loginFormInput:focus {
-    border-color: #2563eb;
+    border-color: rgb(20, 20, 206);
   }
   .loginFormButton {
     background-color: #ced0d4;
