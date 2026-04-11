@@ -120,7 +120,6 @@ const Signup = () => {
                   value={true}
                   onChange={updateDetail}
                   className="signupFormRadioInput"
-                  checked
                 />
                 <label htmlFor="isAgency">Yes</label>
               </div>

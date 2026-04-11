@@ -57,9 +57,7 @@
     margin-right: 5px;
   }
   .signupFormButtonContainer {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
+    margin-top: 300px;
   }
   .signupFormButton {
     background-color: rgb(60, 60, 243);
