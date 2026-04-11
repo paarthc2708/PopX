@@ -1,46 +1,140 @@
-@media screen and (max-width: 768px) {
+/* ===== Reset & Base Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Mobile First (Default) ===== */
+.profileContainer {
+  display: flex;
+  flex-direction: column;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+.profileTopSection {
+  font-size: clamp(16px, 4vw, 20px);
+  font-weight: 500;
+  color: rgb(74, 69, 69);
+  background-color: white;
+  margin-bottom: 20px;
+  text-align: left;
+  padding: 20px;
+}
+
+.profileCard {
+  padding: 20px;
+  border-bottom: 2px dotted #b2bccb;
+}
+
+.profileCardContent {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.profileImage {
+  width: clamp(70px, 20vw, 100px);
+  height: clamp(70px, 20vw, 100px);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profileInfo {
+  text-align: left;
+  color: black;
+  flex: 1;
+  min-width: 200px;
+}
+
+.profileName {
+  font-size: clamp(16px, 4vw, 20px);
+  font-weight: 600;
+  color: black;
+  margin-bottom: 5px;
+}
+
+.profileCardDescription {
+  font-size: clamp(14px, 3.5vw, 16px);
+  color: black;
+  text-align: left;
+  line-height: 1.5;
+}
+
+/* ===== Tablet (≥768px) ===== */
+@media screen and (min-width: 768px) {
   .profileContainer {
-    display: flex;
-    flex-direction: column;
-    background-color: #f5f5f5;
-    min-height: 100vh;
+    align-items: center;
   }
+
   .profileTopSection {
-    font-size: 20px;
-    font-weight: 400;
-    color: rgb(74, 69, 69);
-    background-color: white;
-    margin-bottom: 20px;
-    text-align: left;
-    padding: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 22px;
   }
+
   .profileCard {
-    padding: 20px;
-    border-bottom: 2px dotted #b2bccb;
-  }
-  .profileCardContent {
-    display: flex;
+    width: 90%;
+    max-width: 700px;
+    background-color: white;
+    border-radius: 10px;
+    border: none;
     margin-bottom: 20px;
   }
+
+  .profileCardContent {
+    flex-wrap: nowrap;
+  }
+
+  .profileImage {
+    width: 90px;
+    height: 90px;
+  }
+
+  .profileName {
+    font-size: 20px;
+  }
+}
+
+/* ===== Desktop (≥1024px) ===== */
+@media screen and (min-width: 1024px) {
+  .profileCard {
+    max-width: 800px;
+    padding: 25px;
+  }
+
   .profileImage {
     width: 100px;
     height: 100px;
-    border-radius: 50%;
-    margin-right: 20px;
   }
-  .profileInfo {
-    text-align: left;
-    color: black;
-  }
+
   .profileName {
-    font-size: 18px;
-    font-weight: 600;
-    color: black;
-    margin-bottom: 5px;
+    font-size: 22px;
   }
+
   .profileCardDescription {
-    font-size: 15px;
-    color: black;
-    text-align: left;
+    font-size: 16px;
+  }
+}
+
+/* ===== Large Screens (≥1440px) ===== */
+@media screen and (min-width: 1440px) {
+  .profileCard {
+    max-width: 900px;
+  }
+
+  .profileTopSection {
+    font-size: 24px;
+  }
+
+  .profileName {
+    font-size: 24px;
+  }
+
+  .profileCardDescription {
+    font-size: 18px;
   }
 }

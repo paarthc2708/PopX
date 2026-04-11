@@ -1,73 +1,154 @@
-@media screen and (max-width: 768px) {
+/* ===== Reset & Base Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Mobile First (Default) ===== */
+.signupPageContainer {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+  padding: 20px;
+}
+
+.signupPageContent {
+  width: 100%;
+  max-width: 450px;
+}
+
+.signupPageHeading {
+  color: black;
+  font-size: clamp(22px, 5vw, 36px);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.signupFormInputContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.signupFormLabel {
+  font-size: 14px;
+  color: rgb(20, 20, 206);
+  margin-bottom: 5px;
+}
+
+.signupFormInput {
+  background-color: transparent;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.signupFormInput:focus {
+  border-color: rgb(20, 20, 206);
+}
+
+.signupFormRadioLabel {
+  font-size: 14px;
+  color: rgb(48, 43, 43);
+  margin-bottom: 5px;
+}
+
+.signupFormRadioInputsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.signupFormRadioInputContainer {
+  display: flex;
+  align-items: center;
+}
+
+.signupFormRadioInput {
+  margin-right: 5px;
+}
+
+.signupFormButtonContainer {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.signupFormButton {
+  background-color: rgb(60, 60, 243);
+  color: white;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: clamp(14px, 3.5vw, 16px);
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+}
+
+.signupFormButton:hover {
+  opacity: 0.9;
+}
+
+/* ===== Tablet (≥768px) ===== */
+@media screen and (min-width: 768px) {
   .signupPageContainer {
-    min-height: 100vh;
-    background-color: #f5f5f5;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    text-align: left;
+    align-items: center;
+    text-align: center;
   }
+
   .signupPageContent {
-    padding: 20px;
+    padding: 30px;
   }
+
   .signupPageHeading {
-    color: black;
-    font-size: 25px;
-    font-weight: 700;
-    margin-bottom: 10px;
-    padding-right: 150px;
+    font-size: clamp(28px, 4vw, 34px);
   }
-  .signupFormInputContainer {
-    display: flex;
-    flex-direction: column;
-  }
-  .signupFormLabel {
-    font-size: 14px;
-    color: rgb(20, 20, 206);
-    margin-bottom: 5px;
-  }
-  .signupFormInput {
-    background-color: transparent;
-    padding: 10px 12px;
-    border: 1px solid #d1d5db;
-    border-radius: 6px;
-    font-size: 14px;
-    outline: none;
-    margin-bottom: 15px;
-  }
-  .signupFormInput:focus {
-    border-color: rgb(20, 20, 206);
-  }
-  .signupFormRadioLabel {
-    font-size: 14px;
-    color: rgb(48, 43, 43);
-    margin-bottom: 5px;
-  }
-  .signupFormRadioInputsContainer {
-    display: flex;
-    flex-direction: row;
-    margin-bottom: 15px;
-  }
-  .signupFormRadioInputContainer {
-    display: flex;
-    flex-direction: row;
-    margin-right: 15px;
-  }
-  .signupFormRadioInput {
-    margin-right: 5px;
-  }
-  .signupFormButtonContainer {
-    margin-top: 300px;
-  }
+
   .signupFormButton {
-    background-color: rgb(60, 60, 243);
-    color: white;
-    width: 100%;
-    padding: 10px;
-    border: none;
-    border-radius: 5px;
-    font-size: 15px;
-    cursor: pointer;
-    margin-bottom: 10px;
+    width: 250px;
+    align-self: center;
+  }
+}
+
+/* ===== Desktop (≥1024px) ===== */
+@media screen and (min-width: 1024px) {
+  .signupPageContent {
+    max-width: 500px;
+  }
+
+  .signupPageHeading {
+    font-size: 38px;
+  }
+
+  .signupFormButton {
+    width: 280px;
+    font-size: 17px;
+  }
+}
+
+/* ===== Large Screens (≥1440px) ===== */
+@media screen and (min-width: 1440px) {
+  .signupPageContent {
+    max-width: 550px;
+  }
+
+  .signupPageHeading {
+    font-size: 44px;
+  }
+
+  .signupFormButton {
+    width: 300px;
+    padding: 14px;
   }
 }
